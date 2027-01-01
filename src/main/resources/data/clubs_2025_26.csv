@@ -1,0 +1,37 @@
+# code,name,association,coefficient,titleHolder,stadium,city,capacity  (UEFA Champions League 2025/26 league phase)
+PSG,Paris Saint-Germain,FRA,118.500,true,Parc des Princes,Paris,47929
+RMA,Real Madrid,ESP,143.500,false,Santiago Bernabéu,Madrid,83186
+MCI,Manchester City,ENG,137.750,false,Etihad Stadium,Manchester,53400
+BAY,Bayern Munich,GER,135.250,false,Allianz Arena,Munich,75024
+LIV,Liverpool,ENG,125.500,false,Anfield,Liverpool,61276
+INT,Inter Milan,ITA,116.250,false,San Siro,Milan,75817
+CHE,Chelsea,ENG,109.000,false,Stamford Bridge,London,40173
+BVB,Borussia Dortmund,GER,106.750,false,Signal Iduna Park,Dortmund,81365
+BAR,Barcelona,ESP,103.250,false,Spotify Camp Nou,Barcelona,99354
+ARS,Arsenal,ENG,98.000,false,Emirates Stadium,London,60704
+B04,Bayer Leverkusen,GER,95.250,false,BayArena,Leverkusen,30210
+ATM,Atlético Madrid,ESP,93.500,false,Riyadh Air Metropolitano,Madrid,70460
+SLB,Benfica,POR,87.750,false,Estádio da Luz,Lisbon,64642
+ATA,Atalanta,ITA,82.000,false,New Balance Arena,Bergamo,24950
+VIL,Villarreal,ESP,82.000,false,Estadio de la Cerámica,Villarreal,23008
+JUV,Juventus,ITA,74.250,false,Allianz Stadium,Turin,41507
+SGE,Eintracht Frankfurt,GER,74.000,false,Deutsche Bank Park,Frankfurt,58000
+CLB,Club Brugge,BEL,71.750,false,Jan Breydel Stadium,Bruges,29062
+TOT,Tottenham Hotspur,ENG,70.250,false,Tottenham Hotspur Stadium,London,62850
+PSV,PSV Eindhoven,NED,69.250,false,Philips Stadion,Eindhoven,35000
+AJA,Ajax,NED,67.250,false,Johan Cruyff Arena,Amsterdam,55500
+NAP,Napoli,ITA,61.000,false,Stadio Diego Armando Maradona,Naples,54726
+SCP,Sporting CP,POR,59.000,false,Estádio José Alvalade,Lisbon,50095
+OLY,Olympiacos,GRE,56.500,false,Karaiskakis Stadium,Piraeus,32115
+SLA,Slavia Prague,CZE,51.000,false,Fortuna Arena,Prague,19370
+BOD,Bodø/Glimt,NOR,49.000,false,Aspmyra Stadion,Bodø,8270
+OM,Marseille,FRA,48.000,false,Orange Vélodrome,Marseille,67394
+FCK,Copenhagen,DEN,44.875,false,Parken,Copenhagen,38065
+ASM,Monaco,FRA,41.000,false,Stade Louis II,Monaco,16360
+GAL,Galatasaray,TUR,38.250,false,RAMS Park,Istanbul,52280
+USG,Union Saint-Gilloise,BEL,36.000,false,King Baudouin Stadium,Brussels,50093
+QAR,Qarabağ,AZE,32.000,false,Tofiq Bahramov Republican Stadium,Baku,31200
+ATH,Athletic Bilbao,ESP,26.750,false,San Mamés,Bilbao,53289
+NEW,Newcastle United,ENG,23.039,false,St James' Park,Newcastle upon Tyne,52305
+PAF,Pafos,CYP,11.125,false,Alphamega Stadium,Limassol,10700
+KAI,Kairat,KAZ,5.500,false,Central Stadium,Almaty,23804
